@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/0.5.128-alpha">
+  <PropertyGroup>
+    <StartupCommand>npm run dev</StartupCommand>
+    <JavaScriptTestRoot>src\</JavaScriptTestRoot>
+    <JavaScriptTestFramework>Jest</JavaScriptTestFramework>
+    <!-- Allows the build (or compile) script located on package.json to run on Build -->
+    <ShouldRunBuildScript>false</ShouldRunBuildScript>
+    <!-- Folder where production build objects will be placed -->
+    <PublishAssetsDirectory>$(MSBuildProjectDirectory)\dist</PublishAssetsDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="src\Components\Navbar\" />
+    <Folder Include="src\Components\Layout\" />
+    <Folder Include="src\Components\Card\" />
+    <Folder Include="src\Components\CheckoutSideMenu\" />
+    <Folder Include="src\Components\OrdersCard\" />
+    <Folder Include="src\Components\OrderCard\" />
+    <Folder Include="src\Components\ProductDetail\" />
+    <Folder Include="src\Context\" />
+    <Folder Include="src\utils\" />
+    <Folder Include="src\Pages\Home\" />
+    <Folder Include="src\Pages\MyAccount\" />
+    <Folder Include="src\Pages\MyOrders\" />
+    <Folder Include="src\Pages\MyOrder\" />
+    <Folder Include="src\Pages\Equipo\" />
+    <Folder Include="src\Pages\NotFound\" />
+    <Folder Include="src\Pages\SignIn\" />
+  </ItemGroup>
+</Project>
